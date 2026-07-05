@@ -1,0 +1,24 @@
+.testi-page{background:var(--white)}
+.word-wrap{display:inline-block;overflow:hidden;vertical-align:bottom;margin-right:.2em}.word{display:inline-block}
+.testi-hero{min-height:65vh;display:flex;align-items:center;padding:11rem 0 6rem;background:var(--navy);position:relative;overflow:hidden}
+.testi-hero__bg{position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,.04) 1px,transparent 1px);background-size:80px 80px}
+.page-hero-title{font-family:var(--font-display);font-size:clamp(3rem,6vw,6rem);font-weight:400;color:var(--white);line-height:1.05;letter-spacing:-0.02em;margin:.5rem 0 1.5rem}
+.testi-hero__desc{font-size:1.05rem;color:rgba(255,255,255,.65);max-width:540px;line-height:1.7}
+.testi-grid-section{padding:7rem 0;background:var(--off-white)}
+.testi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.testi-card{background:var(--white);padding:3rem 2.5rem;border:1px solid var(--border);display:flex;flex-direction:column;gap:1.5rem;transition:box-shadow .3s}
+.testi-card:hover{box-shadow:var(--shadow-md)}
+.testi-card__quote-mark{font-family:var(--font-display);font-size:4rem;color:var(--gold);opacity:.25;line-height:1;margin-bottom:-1rem}
+.testi-card blockquote{font-size:1rem;color:var(--text-mid);line-height:1.8;font-style:italic;flex:1}
+.testi-card__footer{display:flex;align-items:center;gap:1rem;border-top:1px solid var(--border);padding-top:1.5rem}
+.testi-card__avatar{width:44px;height:44px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;color:var(--gold);font-family:var(--font-display);flex-shrink:0}
+.testi-card__meta strong{display:block;font-size:.9rem;color:var(--navy)}
+.testi-card__meta span{font-size:.8rem;color:var(--text-muted)}
+.testi-card__industry{margin-left:auto;font-family:var(--font-mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,168,76,.35);padding:.25rem .65rem;white-space:nowrap;flex-shrink:0}
+.testi-metrics{background:var(--navy);border-top:1px solid rgba(255,255,255,.08);padding:5rem 0}
+.testi-metrics__grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.testi-metric{text-align:center;padding:3rem 2rem;border-right:1px solid rgba(255,255,255,.08)}
+.testi-metric:last-child{border-right:none}
+.testi-metric__val{display:block;font-family:var(--font-display);font-size:3rem;font-weight:700;color:var(--gold);line-height:1;letter-spacing:-0.03em}
+.testi-metric__label{display:block;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-top:.6rem}
+@media(max-width:900px){.testi-grid{grid-template-columns:1fr}.testi-metrics__grid{grid-template-columns:repeat(2,1fr)}}

@@ -1,0 +1,24 @@
+.footer { background:var(--navy); color:rgba(255,255,255,0.7); }
+.footer__main { display:grid; grid-template-columns:2fr 1fr 1fr 1.5fr; gap:4rem; padding:5rem 0 4rem; border-bottom:1px solid rgba(255,255,255,0.08); }
+
+.footer__logo { display:flex; align-items:center; gap:0.75rem; margin-bottom:1.25rem; }
+.footer__logo-emblem { width:40px; height:40px; background:var(--gold); color:var(--navy); font-family:var(--font-display); font-size:1.3rem; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+.footer__logo-name { display:block; font-family:var(--font-display); font-size:1.2rem; font-weight:700; color:var(--white); line-height:1; }
+.footer__logo-sub { display:block; font-family:var(--font-mono); font-size:0.5rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.4); margin-top:3px; }
+.footer__desc { font-size:0.875rem; line-height:1.75; margin-bottom:1.5rem; color:rgba(255,255,255,0.5); max-width:280px; }
+.footer__social { display:inline-flex; align-items:center; gap:0.5rem; font-size:0.78rem; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--gold); border-bottom:1px solid rgba(201,168,76,0.3); padding-bottom:2px; transition:border-color 0.3s; }
+.footer__social:hover { border-color:var(--gold); }
+
+.footer__col h4 { font-family:var(--font-mono); font-size:0.6rem; letter-spacing:0.18em; text-transform:uppercase; color:rgba(255,255,255,0.35); margin-bottom:1.5rem; }
+.footer__col a { display:block; font-size:0.875rem; color:rgba(255,255,255,0.55); margin-bottom:0.65rem; transition:color 0.25s; }
+.footer__col a:hover { color:var(--gold); }
+
+.footer__contact-item { display:flex; align-items:flex-start; gap:0.6rem; margin-bottom:0.9rem; font-size:0.85rem; color:rgba(255,255,255,0.55); line-height:1.5; }
+.footer__contact-item svg { color:var(--gold); flex-shrink:0; margin-top:2px; }
+.footer__contact-item a { color:rgba(255,255,255,0.55); transition:color 0.25s; }
+.footer__contact-item a:hover { color:var(--gold); }
+
+.footer__bottom { display:flex; justify-content:space-between; padding:1.5rem 0; font-size:0.72rem; color:rgba(255,255,255,0.25); font-family:var(--font-mono); letter-spacing:0.03em; }
+
+@media (max-width:1024px) { .footer__main { grid-template-columns:1fr 1fr; gap:3rem; } }
+@media (max-width:640px) { .footer__main { grid-template-columns:1fr; } .footer__bottom { flex-direction:column; gap:0.4rem; text-align:center; } }
